@@ -1,0 +1,12 @@
+# References
+
+- Berger, J., Burton, J. W., Hertwig, R., Kosch, T., Kurvers, R. H. J. M., Kurzenberger, B., Lazik, C., Onnasch, L., Rieger, T., Thoma, A. I., Wulff, D. U., & Herzog, S. M. (2026). Human learning is an understudied but promising lever for boosting human–AI synergy. *Proceedings of the National Academy of Sciences, 123*(39), e2536100123. https://doi.org/10.1073/pnas.2536100123
+- Dietvorst, B. J., Simmons, J. P., & Massey, C. (2018). Overcoming algorithm aversion: People will use imperfect algorithms if they can (even slightly) modify them. *Management Science, 64*(3), 1155–1170. https://doi.org/10.1287/mnsc.2016.2643
+- Efendić, E., & Van de Calseyde, P. (2026). *Conversing with a disagreeing LLM improves people's inaccurate predictions* [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/rzyqs_v1
+- Mellers, B., Stone, E., Atanasov, P., Rohrbaugh, N., Metz, S. E., Ungar, L., Bishop, M. M., Horowitz, M., Merkle, E., & Tetlock, P. (2015). The psychology of intelligence analysis: Drivers of prediction accuracy in world politics. *Journal of Experimental Psychology: Applied, 21*(1), 1–14. https://doi.org/10.1037/xap0000040
+- Schoenegger, P., Park, P. S., Karger, E., Trott, S., & Tetlock, P. E. (2025). AI-augmented predictions: LLM assistants improve human forecasting accuracy. *ACM Transactions on Interactive Intelligent Systems, 15*(1), 4:1–4:25. https://doi.org/10.1145/3707649
+- Schoenegger, P., Tuminauskaite, I., Park, P. S., Bastos, R. V. S., & Tetlock, P. E. (2024). Wisdom of the silicon crowd: LLM ensemble prediction capabilities rival human crowd accuracy. *Science Advances, 10*(45), eadp1528. https://doi.org/10.1126/sciadv.adp1528
+- Tetlock, P. E., & Gardner, D. (2015). *Superforecasting: The art and science of prediction*. Crown.
+- Vaccaro, M., Almaatouq, A., & Malone, T. (2024). When combinations of humans and AI are useful: A systematic review and meta-analysis. *Nature Human Behaviour, 8*(12), 2293–2303. https://doi.org/10.1038/s41562-024-02024-1
+- Vaccaro, M., Almaatouq, A., & Malone, T. W. (2026). *AutoAnalysis: An automated, self-updating meta-analysis of human-AI collaboration* [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2610.42001
+- Zhao, W., Ren, X., Hessel, J., Cardie, C., Choi, Y., & Deng, Y. (2024). WildChat: 1M ChatGPT interaction logs in the wild. *International Conference on Learning Representations (ICLR 2024)*. https://arxiv.org/abs/2405.01470
